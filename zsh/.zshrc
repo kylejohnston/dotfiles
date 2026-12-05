@@ -109,18 +109,9 @@ take () {
 # zprof
 # uncomment zprof + the first line to measure performance
 
-# Herd injected PHP binary.
-# export PATH="/Users/kylejohnston/Library/Application Support/Herd/bin/":$PATH
-
 # Log
 # 2025-01-05 added setopt hist_ lines, enabled history
 # 2025-03-29 added take function
-
-# Herd injected PHP binary.
-export PATH="/Users/kylejohnston/Library/Application Support/Herd/bin/":$PATH
-
-# Herd injected PHP 8.2 configuration.
-export HERD_PHP_82_INI_SCAN_DIR="/Users/kylejohnston/Library/Application Support/Herd/config/php/82/"
 
 export NVM_DIR="$HOME/.nvm"
 
