@@ -1,4 +1,4 @@
-- After ANY correction from the user: update `tasks/lessons.md` with the pattern
+- When the user corrects a mistake that is likely to come up again in later sessions, record the pattern in `tasks/lessons.md`.
 
 ## Writing style
 
@@ -12,13 +12,13 @@ Avoid AI-writing tropes. Use full sentences in plain prose rather than headline-
 ## Workflow Preferences
 
 ## Project Initialization
-When starting work in a project that has no CLAUDE.md, run `/init` first to generate one, except when the request is a spec interview (below).
+When you start implementation work in a single code project that has no CLAUDE.md, run `/init` first to generate one. Skip it for a folder that holds several unrelated projects (such as ~/projects), for a question that needs no code changes, and for a spec interview (below).
 
 ## Interview-Driven Specs
-When asked to create a spec via interview, start asking questions IMMEDIATELY. Do not autonomously explore the codebase first unless explicitly requested.
+When asked to create a spec via interview, start with your first question. Explore the codebase only if I ask you to.
 
-## Subagent-Driven Development
-For multi-component builds (e.g., Astro sites from spec), dispatch multiple focused subagents in parallel rather than one monolithic agent.
+## Delegating to subagents
+For multi-component builds (e.g., Astro sites from a spec), use parallel subagents for components that are independent and big enough to repay a subagent's start-up reading, each with a precise brief and a compact result. Build a component yourself when it takes only a handful of tool calls, and keep review and verification in your own loop.
 
 ## Frontend Development Principles
 Apply YAGNI > KISS > Readable Code > DRY when principles conflict.
