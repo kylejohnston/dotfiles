@@ -1,6 +1,5 @@
 
 # If you come from bash you might have to change your $PATH.
-export PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin:$PATH"
 export PATH="/usr/.composer/vendor/bin:$PATH"
 export PATH="$PATH:/Users/kylejohnston/.local/bin"
 export PATH="$HOME/.dotfiles/bin:$PATH"

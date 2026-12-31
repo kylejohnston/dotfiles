@@ -16,6 +16,9 @@ alias yg="yt-dlp"
 alias sn="sudo nano"
 alias vim="nvim"
 alias v="nvim"
+alias audio="sudo killall coreaudiod"
+alias awake="caffeinate -ims"
+# i: idle system sleep, m: disk awake, s: system awake
 
 alias weather="curl -4 http://wttr.in"
 
